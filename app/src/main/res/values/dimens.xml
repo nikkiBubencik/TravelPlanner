@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="common_padding">8.dp</dimen>
+    <string name="date">Date</string>
+    <string name="entryText">Enter your Journal Entry Here…</string>
+    <string name="journal_entry_header">Journal Entry</string>
+    <string name="del_journal_entry">Delete Journal Entry</string>
+    <string name="no_activities">You have no activities planned</string>
+</resources>

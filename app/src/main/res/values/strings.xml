@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Travel Planner</string>
+    <string name="app_header">Travel Planner</string>
+    <string name="del_trip">delete trip</string>
+    <string name="destination">Destination</string>
+    <string name="notes">Notes</string>
+    <string name="airline">Transportation</string>
+    <string name="hotel">Accomodations</string>
+    <string name="endDate">Return Date</string>
+    <string name="startDate">Departure Date</string>
+    <string name="activityName">Activity Name</string>
+    <string name="activityDate">Date</string>
+    <string name="time">Time</string>
+    <string name="location">Adress or location</string>
+    <string name="comapny">Company</string>
+    <string name="itenerary_header">Itinerary</string>
+    <string name="del_activity">Delete Activity</string>
+    <string name="no_trips">You currently have no trips planned</string>
+</resources>
